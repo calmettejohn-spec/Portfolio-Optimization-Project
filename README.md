@@ -5,10 +5,10 @@ Personal portfolio research project comparing the S&P 500 with short- and interm
 ## Key Findings
 
 - Evaluated 21 portfolio allocations using approximately 15 years of historical market data.
-- The all-equity portfolio achieved the highest full-period Sharpe-like ratio of 0.90.
-- The allocation optimized during the training period achieved a Sharpe-like ratio of 1.14, which declined to 0.37 during out-of-sample testing.
-- Results illustrate the limitations of historical optimization when market conditions change.
-
+- The 100% equity portfolio generated the highest absolute returns in both the training and testing periods.
+- The optimized allocation of 35% equities and 65% Treasuries achieved the highest training-period Sharpe-like ratio of 1.14.
+- During out-of-sample testing, the optimized portfolio's Sharpe-like ratio declined to 0.37, compared with 0.77 for the all-equity portfolio.
+- These results demonstrate the sensitivity of portfolio optimization to changing market conditions and the importance of out-of-sample testing.
 
 ## Run
 
