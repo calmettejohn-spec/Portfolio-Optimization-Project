@@ -2,6 +2,14 @@
 
 Personal portfolio research project comparing the S&P 500 with short- and intermediate-term U.S. Treasury exposure. It was built to investigate whether diversification improves historical risk-adjusted returns and whether an allocation chosen from past data holds up in a later period.
 
+## Key Findings
+
+- Evaluated 21 portfolio allocations using approximately 15 years of historical market data.
+- The all-equity portfolio achieved the highest full-period Sharpe-like ratio of 0.90.
+- The allocation optimized during the training period achieved a Sharpe-like ratio of 1.14, which declined to 0.37 during out-of-sample testing.
+- Results illustrate the limitations of historical optimization when market conditions change.
+
+
 ## Run
 
 ```bash
@@ -41,10 +49,3 @@ The central lesson was how sensitive historically 'optimal' allocations can be t
 
 ### Out-of-Sample Performance
 ![Out-of-sample results](out_of_sample_growth.png)
-
-## Key Findings
-
-- Evaluated 21 portfolio allocations using approximately 15 years of historical market data.
-- The all-equity portfolio achieved the highest full-period Sharpe-like ratio of 0.90.
-- The allocation optimized during the training period achieved a Sharpe-like ratio of 1.14, which declined to 0.37 during out-of-sample testing.
-- Results illustrate the limitations of historical optimization when market conditions change.
