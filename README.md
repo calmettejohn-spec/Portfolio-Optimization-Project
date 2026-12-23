@@ -31,3 +31,14 @@ The script downloads adjusted daily closing prices from Yahoo Finance via `yfina
 ## Project learning
 
 The central lesson was how sensitive historically 'optimal' allocations can be to their training sample. Selecting allocations solely on historical risk-adjusted returns can lead to disappointing out-of-sample performance when market conditions shift.
+## Results
+
+### Historical Portfolio Performance
+![Historical growth](historical_growth.png)
+
+### Risk-Return Analysis
+![Allocation analysis](allocation_risk_return.png)
+
+### Out-of-Sample Performance
+![Out-of-sample results](out_of_sample_growth.png)
+
