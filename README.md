@@ -24,6 +24,7 @@ The script downloads adjusted daily closing prices from Yahoo Finance via `yfina
 1. **Historical comparison:** 100% VOO vs. 70% VOO/30% IEF vs. 70% VOO/15% SHY/15% IEF.
 2. **Allocation sweep:** Test stock weights from 0% to 100% in 5% increments, allocating remaining weight equally to SHY and IEF. Rank by a simplified Sharpe-like score.
 3. **Out-of-sample test:** Select a stock weight using returns through 2020, then compare its performance from 2021 onward with 100% VOO and a fixed 70/30 stock/Treasury portfolio.
+4. **AI-assisted development**
 
 ### Key assumptions and caveats
 
